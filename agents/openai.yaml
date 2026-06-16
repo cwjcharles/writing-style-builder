@@ -1,4 +1,0 @@
-interface:
-  display_name: "文风 Skill 构建器"
-  short_description: "帮你从代表作、偏好和改稿里，造出一份可迭代的个人 AI 文风 Skill。"
-  default_prompt: "Use $writing-style-builder to help me build and iterate a personal Chinese AI writing-style skill from my sample articles, preferences, and edits."
