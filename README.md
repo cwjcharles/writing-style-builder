@@ -1,8 +1,8 @@
 # 文风 Skill 构建器
 
-版本：1.8.1  
+版本：1.8.2  
 作者：Charles Chen  
-最后更新：2026-06-16（README 同步 - 保留原版流程总览）
+最后更新：2026-06-18（Darwin 优化 - 入口判据与目录同步）
 
 `writing-style-builder` 是一个用于创建和迭代个人 AI 文风 Skill 的元技能。它不会直接替用户写文章，而是引导用户把自己的写作偏好、表达习惯、结构判断、禁用表达和自检标准沉淀成一份可复用的 `SKILL.md`。
 
@@ -71,8 +71,6 @@
 ```text
 writing-style-builder/
 ├── SKILL.md
-├── agents/
-│   └── openai.yaml
 ├── assets/
 │   └── style-skill-template.md
 ├── references/
@@ -86,7 +84,6 @@ writing-style-builder/
 主要文件说明：
 
 - `SKILL.md`：技能主体，定义触发场景、工作流程、检查点和异常处理。
-- `agents/openai.yaml`：面向 OpenAI/Codex 界面的展示元数据。
 - `assets/style-skill-template.md`：生成个人文风 Skill 时使用的模板，按 8 个质量模式分区。
 - `references/quality-patterns.md`：高质量文风 Skill 的 8 个结构模式与验收标准（文风中立），生成与验收时对照使用。
 - `references/interview-questions.md`：自我访谈问题清单。
@@ -136,12 +133,18 @@ Use $writing-style-builder to help me build a personal writing-style skill.
 
 ## 版本信息
 
-- **当前版本**：1.8.1
+- **当前版本**：1.8.2
 - **作者**：Charles Chen
 - **类型**：AI Skill / Meta Skill
 - **语言**：中文
 
 ### 版本历史
+
+**v1.8.2 (2026-06-18)**
+- 压缩 frontmatter description，保留触发词和职责边界，降低解析噪音。
+- 增加「入口判断规则」表，把 A/B/边界澄清/继续当前阶段写成可执行判据。
+- 修正检查点：只有入口判断存在歧义时才停下确认，避免无歧义场景多问一步。
+- README 目录结构与当前文件树同步，移除不存在的 `agents/openai.yaml`。
 
 **v1.8.1 (2026-06-16)**
 - README 与当前 `SKILL.md` 同步：保留原版主流程总览，不新增独立 A-0 步骤。
