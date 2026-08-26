@@ -17,8 +17,8 @@ description: >
   - 本文件是「成品文风 skill」，只描述「这个人怎么写」。严禁把「如何迭代/维护这份 skill」
     的元流程写进成品——那是 writing-style-builder 的职责。用户以后要继续打磨，调用
     /writing-style-builder（入口 B），不靠本文件自述。
-  - 交付目录必须同时包含 references/less-ai-tone-rules.md；从构建器母版完整复制，不得只引用
-    构建器路径，也不得省略规则卡片或豁免边界。
+  - 交付目录必须包含 references/less-ai-tone-rules.md 并完整复制母版。副本只保留规则集元数据
+    和运行规则：来源写 GitHub 提交地址，不写本地路径、构建器说明或逐卡版本号。
 -->
 
 # 我的 AI 文风 Skill
@@ -123,9 +123,7 @@ description: >
 
 ## 通用去 AI 味规则
 
-写作、改稿和交稿前，必须先读取 `references/less-ai-tone-rules.md`。其中全部 `LAT-*` 规则默认生效；只能处理文件明确列出的触发项，未命中内容保持原样，不能凭“像 AI”“不自然”等主观感受扩大修改范围。
-
-通用规则是本 Skill 的必备执行能力，但不代表我的个人偏好。它不依赖另行安装或调用其他 Skill。
+写作、改稿和交稿前读取 `references/less-ai-tone-rules.md`。全部 `LAT-*` 默认生效；只处理明确命中项，未命中内容保持原样。该文件是内置能力，不代表个人偏好，也不依赖其他 Skill。
 
 ## 个人风格例外
 
