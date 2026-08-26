@@ -2,20 +2,15 @@
 
 ## 模块身份
 
-- 上游项目：`lieflat-less-ai-tone`
-- 本地来源：`D:\temp\.agents\skills\lieflat-less-ai-tone\SKILL.md`
-- 当前上游 commit：`27d2923`
-- 当前同步日期：2026-08-26
-- 当前纳入规则：11 类，ID 范围 `LAT-01`–`LAT-11`
+- 上游版本：[lieflat-less-ai-tone@27d2923](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/commit/27d2923)
+- 模块版本：v1.0｜同步：2026-08-26｜范围：`LAT-01`–`LAT-11`
 - 融合方式：构建器受控母版 + 每个个人 Skill 的完整规则副本 + 独立升级记录
-
-本模块是每个个人文风 Skill 的必备通用能力，但不冒充用户个人偏好。创建时必须把构建器母版完整复制到个人 Skill 的 `references/less-ai-tone-rules.md`；个人 Skill 不得依赖另行安装或调用上游项目。全部规则默认生效，只有有证据且经用户确认的局部例外可以覆盖对应范围。
 
 ## 个人 Skill 交付契约
 
 1. 个人 Skill 目录必须包含 `SKILL.md` 和 `references/less-ai-tone-rules.md`。
 2. 个人 `SKILL.md` 必须要求写作、改稿和交稿前读取规则副本。
-3. 规则副本必须保留模块版本、上游 commit/tag、同步日期和规则 ID 范围。
+3. 规则副本必须保留模块版本、上游提交地址、同步日期和规则 ID 范围。
 4. 个人风格例外只记录在个人 `SKILL.md`，不修改通用规则副本。
 5. 每条例外必须包含规则 ID、例外范围、适用场景、证据摘要和“已确认”状态；不能整条关闭规则。
 6. 拒绝或暂不确定的候选冲突不登记为例外，通用规则继续生效。
@@ -60,7 +55,7 @@
 
 ```text
 版本：v<major>.<minor>
-上游 commit/tag：<commit-or-tag>
+上游：https://github.com/larashero3-dotcom/lieflat-less-ai-tone/commit/<commit>
 同步日期：YYYY-MM-DD
 新增：<LAT IDs>
 修改：<LAT IDs>

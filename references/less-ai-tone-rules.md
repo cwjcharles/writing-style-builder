@@ -1,11 +1,6 @@
 # 通用去 AI 味白名单规则
 
-> 版本：v1.0  
-> 上游：`lieflat-less-ai-tone`  commit `27d2923`  
-> 同步日期：2026-08-26  
-> 规则 ID 范围：`LAT-01`–`LAT-11`
-
-本文件是 `writing-style-builder` 维护的受控规则母版。创建个人文风 Skill 时，必须完整复制到该 Skill 的 `references/less-ai-tone-rules.md`，使个人 Skill 无需另行调用 `lieflat-less-ai-tone` 即可独立执行通用去 AI 味扫描。它只描述可定位、可最小改写的生成痕迹，不冒充用户个人偏好；每次使用都必须遵守信息守恒和“未命中即不改”。
+> 版本：v1.0｜上游：[lieflat-less-ai-tone@27d2923](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/commit/27d2923)｜同步：2026-08-26｜范围：`LAT-01`–`LAT-11`
 
 ## 全局约束
 
